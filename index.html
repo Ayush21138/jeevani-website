@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jeevani – Your Family's Digital Dai Maa</title>
+<link rel="icon" type="image/png" href="logo-horizontal-transparent.png">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -46,8 +47,10 @@
     text-decoration: none;
   }
   .nav-logo-icon {
-    width: 36px; height: 36px;
-  }
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
   .nav-cta {
     background: var(--teal); color: white;
     padding: 10px 24px; border-radius: 50px;
@@ -487,13 +490,8 @@
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">
-    <svg class="nav-logo-icon" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="40" cy="56" rx="28" ry="12" fill="#1D6B5B" opacity="0.12"/>
-      <path d="M40 14 C30 14 22 22 22 32 C22 44 32 52 40 58 C48 52 58 44 58 32 C58 22 50 14 40 14Z" fill="#1D6B5B"/>
-      <path d="M34 34 L38 38 L46 28" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Jeevani
-  </a>
+  <img src="logo-horizontal-transparent.png" alt="Jeevani Logo" class="nav-logo-icon">
+</a>
   <a href="#waitlist" class="nav-cta">Join Waitlist</a>
 </nav>
 
@@ -818,7 +816,9 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">🌿 Jeevani</div>
+  <div class="footer-logo">
+  <img src="logo-horizontal-transparent.png" alt="Jeevani Logo" style="height:70px;">
+</div>
   <p class="footer-tagline">Your Family's Digital Dai Maa</p>
   <p class="footer-warm">"Because every family deserves to be cared for."</p>
   <div class="footer-links">
