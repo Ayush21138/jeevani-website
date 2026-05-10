@@ -467,6 +467,78 @@
   }
 
   /* RESPONSIVE */
+  .custom-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--warm-text);
+  margin-bottom: 10px;
+}
+
+.custom-form input {
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid #D8DDE3;
+  font-size: 16px;
+  font-family: 'DM Sans', sans-serif;
+  background: #FAFAFA;
+  transition: all 0.2s ease;
+}
+
+.custom-form input:focus {
+  outline: none;
+  border-color: var(--teal);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(29,107,91,0.08);
+}
+
+.custom-submit-btn {
+  margin-top: 10px;
+  background: var(--teal);
+  color: white;
+  border: none;
+  padding: 20px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 24px rgba(29,107,91,0.18);
+}
+
+.custom-submit-btn:hover {
+  transform: translateY(-2px);
+  background: #155445;
+}
+
+.form-note {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: -6px;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
   @media (max-width: 768px) {
     .hero-inner { grid-template-columns: 1fr; gap: 40px; }
     .hero-visual { display: none; }
@@ -795,14 +867,46 @@
         <h3>🌿 Register Your Family</h3>
         <p>Free to join. No commitments. Just a warm welcome.</p>
       </div>
-      <div class="gform-wrap">
-        <iframe
-          src="https://docs.google.com/forms/d/e/1FAIpQLSfY9X4eQXDsMnPW_J97jXl8iIbpxTADePZxTIK0T1dDW0fh-w/viewform?embedded=true"
-          height="1162"
-          frameborder="0"
-          marginheight="0"
-          marginwidth="0">Loading…</iframe>
-      </div>
+     <form action="https://formspree.io/f/xpqbkapg" method="POST" class="custom-form">
+
+  <div class="form-row">
+    <div class="form-group">
+      <label>Your Name *</label>
+      <input type="text" name="name" placeholder="e.g. Priya Sharma" required>
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label>Email Address *</label>
+      <input type="email" name="email" placeholder="priya@email.com" required>
+    </div>
+
+    <div class="form-group">
+      <label>City *</label>
+      <input type="text" name="city" placeholder="e.g. Delhi, Mumbai, Bengaluru" required>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>Family Size</label>
+    <input type="text" name="family_size" placeholder="How many people in your family?">
+  </div>
+
+  <button type="submit" class="custom-submit-btn">
+    🌿 Join the Jeevani Family →
+  </button>
+
+  <p class="form-note">
+    🔒 Your information is private and will never be shared. We'll only contact you about Jeevani.
+  </p>
+
+</form>
     </div>
 
     <div class="waitlist-perks">
