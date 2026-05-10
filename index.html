@@ -491,8 +491,7 @@
   margin-bottom: 10px;
 }
 
-.custom-form input,
-.custom-form select {  padding: 18px 20px;
+.custom-form input {  padding: 18px 20px;
   border-radius: 16px;
   border: 1px solid #D8DDE3;
   font-size: 16px;
@@ -501,8 +500,7 @@
   transition: all 0.2s ease;
 }
 
-.custom-form input:focus,
-.custom-form select:focus {  outline: none;
+.custom-form input:focus {  outline: none;
   border-color: var(--teal);
   background: white;
   box-shadow: 0 0 0 4px rgba(29,107,91,0.08);
@@ -893,16 +891,9 @@
     </div>
   </div>
 
-  <div class="form-group">
+ <div class="form-group">
   <label>Family Size</label>
-
-  <select name="family_size" required>
-    <option value="">How many people in your family?</option>
-    <option>1-2 Members</option>
-    <option>3-4 Members</option>
-    <option>5-6 Members</option>
-    <option>7+ Members</option>
-  </select>
+  <input type="text" name="family_size" placeholder="How many people in your family?">
 </div>
 
   <button type="submit" class="custom-submit-btn">
